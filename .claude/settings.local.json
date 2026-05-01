@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ssh:*)",
+      "Bash(python -c ':*)",
+      "Bash(scp:*)"
+    ]
+  }
+}
